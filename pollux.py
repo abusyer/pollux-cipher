@@ -14,3 +14,8 @@ dot = input("DOT (.) Corresponding Characters: ").split()
 dash = input("DASH (-) Corresponding Characters: ").split()
 letter_separator = input("LETTER SEPARATOR Corresponding Characters: ").split()
 word_space = input("WORD SPACE ( ) Corresponding Characters: ").split()
+
+print("\n\n-------- PLAINTEXT --------")
+print("Enter the plaintext you want to encrypt via Pollux Cipher here.\n")
+
+plaintext = input("Plaintext: ")
